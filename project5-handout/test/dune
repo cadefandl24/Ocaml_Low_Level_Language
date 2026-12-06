@@ -1,0 +1,8 @@
+(tests
+ (names student)
+ (libraries project5 oUnit))
+
+(env
+ (dev
+  (flags
+   (:standard -w -27-32-33-34-39))))
